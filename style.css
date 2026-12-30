@@ -1,0 +1,146 @@
+body {
+    background-color: #c8d6a0;
+    text-align: center;
+    font-family: "Press Start 2P", monospace;
+    color:#345a2b;
+
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    background-color: #e4ebc7;
+    color: #35452b;
+    font-family: inherit;
+    font-size: 16px;
+    padding: 20px;
+    margin: 10px;
+    border: 3px solid #35452b;
+    box-shadow: 5px 3px #819460;
+    cursor:  pointer;
+}
+
+button:active {
+    transform: translate(5px, 5px);
+    box-shadow: none;
+}
+
+.pet-options {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.pet-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    padding: 12px;
+    box-sizing: border-box;
+}
+
+.pet-card img,
+.pet-placeholder {
+    width: 192px;
+    height: 192px;
+    margin: 0;
+    image-rendering: pixelated;
+}
+
+.pet-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 70px;
+}
+
+#gameCat {
+    width: 288px;
+    height: 288px;
+    display: block;
+    margin: 20px auto;
+    image-rendering: pixelated;
+}
+
+.stat-bar {
+    width: 280px;
+    height: 20px;
+    background-color: #e4ebc7;
+    border: 3px solid #345a2b;
+    margin: 10px auto;
+}
+
+.stat-fill {
+    width: 100%;
+    height: 100%;
+    background-color: #53673e;
+    transition: width 0.2s;
+}
+
+.pet-room {
+    width: 420px;
+    max-width: 90vw;
+    height: 320px;
+    margin: 20px auto;
+    border: 4px solid #35452b;
+
+    background: linear-gradient (
+        to bottom,
+        #e4ebc7 0%,
+        #e4ebc7 70%,
+        #a4b47d 70%,
+        #a4b47d 100%
+    );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.petStatus {
+    display: inline-block;
+    background-color: #f2f4e2;
+    border: 2px solid #35452b;
+    padding: 12px;
+    font-size: 12px;
+}
+
+.pet-room #gameCat {
+    width: 240px;
+    height: 240px;
+    margin: 0 auto;
+}
+
+.room-window {
+    position: absolute;
+    top: 35px;
+    left: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: #b8d6dc;
+    border: 4px solid #53673e;
+}
+
+.cat-bed {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    width: 80px;
+    height: 30px;
+    background-color: #cbb594;
+    border: 4px solid #755f45;
+}
+
+.food-bowl {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 20px;
+    background-color: #7ba4ad;
+    border: 3px solid #35452b;
+}

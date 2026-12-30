@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>My Virtual Pet</title>
+    <link rel="stylesheet" href="style.css">
+    <link  href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel = "stylesheet">
+</head>
+<body>
+    <h1>My Virtual Pet</h1>
+
+    <!--select your pet-->
+    <div id="Selection">
+
+        <h2>Choose your pet</h2>
+
+        <div class="pet-options">
+
+            <button class="pet-card" onclick="adoptPet('dog')">
+                <img id="dogAnimation"
+                     src="dog_idle/0001.png"
+                     alt="Puppy">
+                Puppy
+            </button>
+
+            <button class="pet-card" onclick="adoptPet('cat')">
+                <img id="catAnimation"
+                     src="cat_idle/0001.png"
+                     alt="Kitten">
+                Kitten
+            </button>
+        </div>
+
+        <button onclick="loadGame()">Continue</button>
+
+    </div>
+    <!--Feed your pet-->
+    <div id="game" hidden>
+
+        <h2>My Pet</h2>
+
+        <div class="pet-room">
+             <P ID="petStatus">I'm feeling good.</P>
+
+             <img id="gameCat"
+             src="cat_idle/0001.png"
+             alt="My Kitten">
+
+             <div class="room-window"></div>
+             <div class="cat-bed"></div>
+             <div class="food-bowl"></div>
+
+        </div>
+
+
+        <p>Fullness: <span id="fullness">100</span></p>
+
+        <div class="stat-bar">
+            <div id="fullnessBar" class="stat-fill"></div>
+        </div>
+
+        <p>Happiness: <span id="happiness">100</span></p>
+
+        <div class="stat-bar">
+            <div id="happinessBar" class="stat-fill"></div>
+        </div>
+
+        <button onclick="feedCat()">Feed</button>
+        <button onclick="playWithCat()">Play</button>
+
+        <button onclick="saveGame()">Save</button>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
